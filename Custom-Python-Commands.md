@@ -43,7 +43,8 @@ Sets the Specified Camera in the specified pass or in all passes
 Capture each selected passes in the specified path, the name will be the pass name and the frame rate ,if you don’t override it, will be taken from the pass settings. The camera will also be taken from the pass.
 ### PC_SetPlayControlFromPass:
 It sets the in/out play control to match the pass settings ( there is also a registered event which takes care of this each time you change the pass)
-### PC_Store_Custom_Channel
+### PC_Store_Custom_Channel:
+This affects all materials in the selection, even objects or directly materials are selected. It shows a pop up window that let you choose some options an then it creates a "_Color4_Passthrough_" node betwen your shader and the "_surface_" input port, also a "_Store_Color_in_Channel_" node with your inputs options so you can store thing in custom AOVS.
 ### PC_Arnold_Framebuffer_Manager:
 Opens a Window to manage which Arnold AOVS add to the render and wich not, also it allowd you to change all the names at a time.
 ### PC_Custom_Framebuffer_Manager:
