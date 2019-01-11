@@ -3,9 +3,12 @@
 Duplicate the master instanced Model for each instance selected and matches each transform
 ### PC_ConvertModelsToNulls:
 Convert each selected model to a basic null object, it preserves the children.
-### PC_Nurbs_To_Curves
-### PC_Curve_By_Nulls
-### PC_Custom_Thickness
+### PC_Nurbs_To_Curves:
+Extract the Nurbs curves from selected object, it lets you choose U/V/ALL and set a color for them.
+### PC_Curve_By_Nulls:
+Create A curve from the selected Nulls and add a cluster center to each point to the null.
+### PC_Custom_Thickness:
+Adds thickness to the selected objects. Its a Ice compound with more controls than the default SI thinckes.
 ### PC_Multi_Compound_Exporter:
 You can export multiple compound at once, specifying if you want to override categories, task, color… You must select then on the explorer, navigating through the explorer ICE Tree children 
 ### PC_Multi_Model_Exporter:
@@ -14,7 +17,8 @@ Export the selected models to the specified folder using the model name as the f
 Opens an explorer where you can go adding models,objs,fbx,etc to the import List, so you can go to many folders as you want and go adding, then choose the options on the specific tabs, and import all in “batch mode”.
 ### PC_Create_Point_Cloud_From_Positions:
 Creates a pointcloud and add points in each selected object position ( first a group with all the selected objects is created and uses that for adding points ) you can choose to delete the original positions at creation time
-### PC_Set_Particle_Colored_Shape
+### PC_Set_Particle_Colored_Shape:
+Lets you pick particles and then it Creates a Compound to allow you to set its color/Shape/Size
 
 # PC_Primitives
 ### PC_Cubesphere:
@@ -40,5 +44,7 @@ Capture each selected passes in the specified path, the name will be the pass na
 ### PC_SetPlayControlFromPass:
 It sets the in/out play control to match the pass settings ( there is also a registered event which takes care of this each time you change the pass)
 ### PC_Store_Custom_Channel
-### PC_Arnold_Framebuffer_Manager
-### PC_Custom_Framebuffer_Manager
+### PC_Arnold_Framebuffer_Manager:
+Opens a Window to manage which Arnold AOVS add to the render and wich not, also it allowd you to change all the names at a time.
+### PC_Custom_Framebuffer_Manager:
+Opens a Window to manage which Custom AOVS add to the render and wich not, also it allowd you to change all the names at a time.
